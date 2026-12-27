@@ -9,3 +9,4 @@ HISTSIZE=10000
 SAVEHIST=10000
 ZSH_AUTOSUGGEST_STRATEGY=(history completion)
 autoload -Uz compinit && compinit
+export EDITOR=micro VISUAL=micro
