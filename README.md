@@ -11,6 +11,11 @@ sudo pacman -S --needed git openssh stow zsh starship ghostty nano micro eza bat
   zsh-autosuggestions zsh-syntax-highlighting github-cli ttf-jetbrains-mono-nerd
 ```
 
+```bash
+sudo zypper install git openssh stow zsh starship ghostty nano micro-editor eza bat zoxide \
+  zsh-autosuggestions zsh-syntax-highlighting gh jetbrains-mono-fonts
+```
+
 ### 2. Clone
 
 ```bash
