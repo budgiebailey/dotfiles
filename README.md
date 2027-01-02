@@ -12,6 +12,11 @@ sudo pacman -S --needed git openssh stow zsh starship ghostty nano micro eza bat
 ```
 
 ```bash
+sudo zypper addrepo https://download.opensuse.org/repositories/shells:zsh-users:zsh-autosuggestions/openSUSE_Tumbleweed/shells:zsh-users:zsh-autosuggestions.repo
+sudo zypper addrepo https://download.opensuse.org/repositories/shells:zsh-users:zsh-syntax-highlighting/openSUSE_Tumbleweed/shells:zsh-users:zsh-syntax-highlighting.repo
+sudo zypper refresh
+sudo zypper install zsh-autosuggestions zsh-syntax-highlighting
+
 sudo zypper install git openssh stow zsh starship ghostty nano micro-editor eza bat zoxide \
   zsh-autosuggestions zsh-syntax-highlighting gh jetbrains-mono-fonts
 ```
